@@ -1,0 +1,10 @@
+[project]
+name = "crew-tutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "crewai[google-genai,tools]>=1.3.0",
+    "notebook>=7.4.7",
+]
